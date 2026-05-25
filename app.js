@@ -1,5 +1,6 @@
 const taskInput = document.getElementById("taskInput");
 const addBtn = document.querySelector("button");
+const taskList = document.getElementById("taskList");
 
 addBtn.addEventListener("click", function () {
 
@@ -9,7 +10,11 @@ addBtn.addEventListener("click", function () {
         return;
     }
 
-    alert("Đã thêm: " + taskText);
+    const li = document.createElement("li");
+
+    li.textContent = taskText;
+
+    taskList.appendChild(li);
 
     taskInput.value = "";
 });
