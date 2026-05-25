@@ -42,3 +42,17 @@ li {
     margin-bottom: 10px;
     border-radius: 5px;
 }
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.deleteBtn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
